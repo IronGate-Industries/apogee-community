@@ -1,0 +1,1 @@
+<warning descr="Package requirement 'pyzmq-ctypes' is not satisfied">import <weak_warning descr="Package containing module 'zmq' is not listed in the project requirements">zmq</weak_warning></warning>

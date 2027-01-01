@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/resources" type="java-resource" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module-library" exported="">
+      <library name="ai.grazie.semantic.engine" type="repository">
+        <properties include-transitive-deps="false" maven-id="ai.grazie:grazie-rules-llm:0.4.84">
+          <verification>
+            <artifact url="file://$MAVEN_REPOSITORY$/ai/grazie/grazie-rules-llm/0.4.84/grazie-rules-llm-0.4.84.jar">
+              <sha256sum>9bdb395ac590163aeaf269aaf75c4e0143ffb1cec206557d864e2d5cf5bc6b19</sha256sum>
+            </artifact>
+          </verification>
+          <exclude>
+            <dependency maven-id="ai.grazie.client:client-cbor-jvm" />
+            <dependency maven-id="ai.grazie.utils:utils-cbor-jvm" />
+          </exclude>
+        </properties>
+        <CLASSES>
+          <root url="jar://$MAVEN_REPOSITORY$/ai/grazie/grazie-rules-llm/0.4.84/grazie-rules-llm-0.4.84.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="jar://$MAVEN_REPOSITORY$/ai/grazie/grazie-rules-llm/0.4.84/grazie-rules-llm-0.4.84-sources.jar!/" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+  </component>
+</module>

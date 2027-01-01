@@ -1,0 +1,44 @@
+{
+  "productCode": "IC",
+  "envVarBaseName": "IDEA",
+  "dataDirectoryBaseName": "ApogeeCommunity",
+  "minRequiredJavaVersion": 25,
+  "baseFileName": "idea",
+  "launch": {
+    "mainClass": "com.intellij.idea.Main",
+    "jvmArguments": {
+      "jnaNativeDir": "plugins/jna-plugin/lib/jna",
+      "pty4jNativeDir": "plugins/pty4j-plugin/lib/pty4j",
+      "skikoNativeDir": "plugins/platform-compose-plugin/lib/skiko-awt-runtime-all",
+      "platformPrefix": "Idea",
+      "splash": true
+    }
+  },
+  "customCommands": [],
+  "vmOptions": {
+    "memory": [
+      "-Xms128m",
+      "-Xmx2048m"
+    ],
+    "product": [
+      "-Djava.nio.file.spi.DefaultFileSystemProvider=com.intellij.platform.core.nio.fs.MultiRoutingFileSystemProvider",
+      "-Dllm.show.ai.promotion.window.on.start=false",
+      "-Didea.disable.collect.statistics=true",
+      "-Didea.suppress.statistics.report=true"
+    ],
+    "os": {
+      "macOS": [
+        "-Dapple.awt.application.appearance=system"
+      ],
+      "Linux": [
+        "-Dsun.tools.attach.tmp.only=true",
+        "-Dawt.lock.fair=true",
+        "-Dawt.toolkit.name=auto",
+        "-Dsun.java2d.vulkan=true"
+      ]
+    }
+  },
+  "ideaProperties": {
+    "fatalErrorNotification": true
+  }
+}

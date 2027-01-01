@@ -1,0 +1,3 @@
+version = "1.0.*"
+upstream-repository = "https://example.invalid/pycharm-test-partial-typeshed"
+partial-stub = true

@@ -1,0 +1,86 @@
+0(1) element: null
+1(2) element: PyAssignmentStatement
+2(3) WRITE ACCESS: a
+3(4) element: PyTryExceptStatement
+4(5,76) element: PyTryPart
+5(6,76) element: PyAssignmentStatement
+6(7,76) WRITE ACCESS: b
+7(8,76) element: PyForStatement
+8(9,76) element: PyTargetExpression: x
+9(10,76) WRITE ACCESS: x
+10(11,76) element: PyTryExceptStatement
+11(12,65) element: PyTryPart
+12(13,65) element: PyAssignmentStatement
+13(14,65) WRITE ACCESS: c
+14(15,65) element: PyTryExceptStatement
+15(16,56) element: PyTryPart
+16(17,56) element: PyAssignmentStatement
+17(18,56) WRITE ACCESS: d
+18(19,56) element: PyIfStatement
+19(20,22,56) READ ACCESS: x
+20(21) element: null. Condition: x == 0:false
+21(56,27) ASSERTTYPE ACCESS: x
+22(23) element: null. Condition: x == 0:true
+23(24,56) ASSERTTYPE ACCESS: x
+24(25) ASSERTTYPE ACCESS: null
+25(26) element: PyStatementList
+26(60) element: PyBreakStatement
+27(28,30,56) READ ACCESS: x
+28(29) element: null. Condition: x == 1:false
+29(56,35) ASSERTTYPE ACCESS: x
+30(31) element: null. Condition: x == 1:true
+31(32,56) ASSERTTYPE ACCESS: x
+32(33) ASSERTTYPE ACCESS: null
+33(34) element: PyStatementList
+34(7,60) element: PyContinueStatement
+35(36,38,56) READ ACCESS: x
+36(37) element: null. Condition: x == 2:false
+37(56,46) ASSERTTYPE ACCESS: x
+38(39) element: null. Condition: x == 2:true
+39(40,56) ASSERTTYPE ACCESS: x
+40(41) ASSERTTYPE ACCESS: null
+41(42) element: PyStatementList
+42(43,56) element: PyRaiseStatement
+43(44,56) READ ACCESS: Exception
+44(45,56) element: PyCallExpression: Exception
+45(56) raise: PyRaiseStatement
+46(47,49,56) READ ACCESS: x
+47(48) element: null. Condition: x == 3:false
+48(56,54) ASSERTTYPE ACCESS: x
+49(50) element: null. Condition: x == 3:true
+50(51,56) ASSERTTYPE ACCESS: x
+51(52) ASSERTTYPE ACCESS: null
+52(53) element: PyStatementList
+53(56) element: PyReturnStatement
+54(55,56) element: PyAssignmentStatement
+55(56,60) WRITE ACCESS: e
+56(57,65) element: PyFinallyPart
+57(58,65) element: PyAssignmentStatement
+58(59,65) WRITE ACCESS: f
+59(65) finally fail exit
+60(61,65) element: PyFinallyPart
+61(62,65) element: PyAssignmentStatement
+62(65,69,63) WRITE ACCESS: f
+63(64,65) element: PyAssignmentStatement
+64(65,69) WRITE ACCESS: g
+65(66,76) element: PyFinallyPart
+66(67,76) element: PyAssignmentStatement
+67(68,76) WRITE ACCESS: h
+68(76) finally fail exit
+69(70,76) element: PyFinallyPart
+70(71,76) element: PyAssignmentStatement
+71(76,72,74) WRITE ACCESS: h
+72(73,76) element: PyAssignmentStatement
+73(8,76,74) WRITE ACCESS: i
+74(75,76) element: PyAssignmentStatement
+75(76,80) WRITE ACCESS: j
+76(77) element: PyFinallyPart
+77(78) element: PyAssignmentStatement
+78(79) WRITE ACCESS: k
+79(85) finally fail exit
+80(81) element: PyFinallyPart
+81(82) element: PyAssignmentStatement
+82(83) WRITE ACCESS: k
+83(84) element: PyAssignmentStatement
+84(85) WRITE ACCESS: l
+85() element: null
